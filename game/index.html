@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNLINE — Tactics of the Ember Pass</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🏮 LANTERNLINE</h1>
+  <p class="tag">Tactics of the Ember Pass — four lantern-keepers, three maps, one road home.</p>
+  <div id="mapline"></div>
+</header>
+<main>
+  <section id="boardwrap">
+    <canvas id="board" width="704" height="512"></canvas>
+    <div id="overlay" hidden></div>
+  </section>
+  <aside id="side">
+    <div class="panel" id="turnpanel">
+      <h2>Turn order <span id="round"></span></h2>
+      <div id="queue"></div>
+    </div>
+    <div class="panel" id="unitpanel"></div>
+    <div class="panel" id="previewpanel"></div>
+    <div id="buttons">
+      <button id="btn-ability">✦ Ability</button>
+      <button id="btn-wait">⏭ Wait / End turn</button>
+      <button id="btn-restart">↻ Restart map</button>
+      <button id="btn-mute">🔊 Sound</button>
+    </div>
+    <div class="panel" id="logpanel"><h2>Battle log</h2><div id="log"></div></div>
+    <p class="help">Click a blue dot to move · click a red-ringed foe to attack (preview first) ·
+    <b>Arrows/WASD</b> cursor · <b>Enter</b> confirm · <b>Tab</b> next foe ·
+    <b>Q</b> ability · <b>Space</b> wait · <b>M</b> mute · <b>R</b> restart.
+    Forest = cover, hill = +range, lantern = heal, ember vent = burns.</p>
+  </aside>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
